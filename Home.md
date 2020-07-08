@@ -1,12 +1,11 @@
 # Einrichtung
-## Github Desktop runterladen
-* Da kann man aussuchen wie man sich das repo lokal anschauen möchte
-* Es kann ein branch ausgewählt oder hinzugefügt werden mit „current Brunch“
-* Es kann eine Aktualisierung des repo gemacht werden mit „Fetch origin“
 ## Atom runterladen 
 * Atom mit packages ausstatten ab min 6:23 - https://www.youtube.com/watch?v=Ei-G0fEOu9I
 > >* Script und Debugger
-* Atom mit Github verbinden- https://www.youtube.com/watch?v=6HsZMl-qV5k
+* Atom mit Github Account verbinden- https://www.youtube.com/watch?v=6HsZMl-qV5k
+
+## Github Desktop runterladen
+* Da kann man aussuchen wie man sich das repo lokal anschauen und bearbeiten möchte z.B. durch Öffnen mit Atom 
 
 # Arbeiten mit GitHub 
 ## Über Atom das Script bearbeiten und speichern 
